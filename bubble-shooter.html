@@ -217,7 +217,7 @@ function resolve(r, c) {
   } else { combo = 0; thudSound(); }
 
   shotsSince++;
-  if (level >= 2 && shotsSince >= 6) { shotsSince = 0; addRow(); }
+  if (level >= 2 && shotsSince >= 20) { shotsSince = 0; addRow(); }
   while (grid.length && grid[grid.length - 1].every(v => v < 0)) grid.pop();
   if (score > high) { high = score; try { localStorage.setItem("bubbleHigh", high); } catch (e) {} }
   updateHud();
